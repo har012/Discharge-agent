@@ -1,0 +1,10 @@
+.env
+
+__pycache__/
+*.pyc
+
+cache/
+outputs/
+traces/
+
+venv/

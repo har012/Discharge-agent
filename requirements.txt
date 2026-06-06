@@ -1,0 +1,10 @@
+langgraph
+langchain
+langchain-google-genai
+pymupdf
+pydantic
+python-dotenv
+pandas
+rapidfuzz
+pytesseract
+pillow
